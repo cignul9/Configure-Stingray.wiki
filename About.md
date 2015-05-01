@@ -1,4 +1,4 @@
-Configure-Stingray is a PowerShell script that is meant to be used by other PowerShell scripts to facilitate the configuration automation of a Stingray/SteelApp appliance (all all my docs referred to as Stingray, because SteelApp is a horrible name).  It loads the SOAP wsdl of the type of configuration specified and then creates a usable interface in Powershell.  Here is an example workflow that where Configure-Stingray might be used:
+Configure-Stingray is a PowerShell script that is meant to be used by other PowerShell scripts to facilitate the configuration automation of a Stingray/SteelApp appliance (all all my docs referred to the software as Stingray, because SteelApp is a horrible name).  It loads the SOAP wsdl of the type of configuration specified and then creates a usable interface in Powershell.  Here is an example workflow that where Configure-Stingray might be used:
 
 ![](http://i.imgur.com/7XR20IV.png)
 
