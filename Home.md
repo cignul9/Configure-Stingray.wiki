@@ -1,0 +1,5 @@
+Configure-Stingray is a PowerShell script that is meant to be used by other PowerShell scripts to facilitate the configuration automation of a Stingray/SteelApp appliance (referred to as Stingray, because SteelApp is a horrible name).  It loads the SOAP wsdl of the type of configuration specified and then creates a usable interface in Powershell.  Here is an example workflow that where Configure-Stingray might be used:
+
+![](http://i.imgur.com/7XR20IV.png)
+
+Examples of a configuration type would be a server pool, or a persistence class, or a server SSL certificate.  Often some aspect of Stingray that requires supporting type to be created or configured correctly first, which would require running the script for each type of supporting type before completing the last type.  Check the supporting .ps1 files for examples of how to automate Stingray config changes with Powershell.
